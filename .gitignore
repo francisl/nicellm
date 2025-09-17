@@ -1,0 +1,51 @@
+# Nim build artifacts
+nimcache/
+c_code/
+build/
+dist/
+bin/
+
+# Compiled objects/binaries
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.out
+
+# Logs and temp files
+*.log
+logs/
+tmp/
+temp/
+
+# Coverage / test reports
+coverage/
+reports/
+test-results/
+junit.xml
+
+# Editors/IDE
+.vscode/
+.idea/
+.fleet/
+*.swp
+*.swo
+*.swn
+*.swm
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Nimble (optional lock/deps)
+nimble.lock
+nimbledeps/
